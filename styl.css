@@ -1,0 +1,545 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(21, 21, 70);
+    color: white;
+}
+
+:root {
+    --gold: #d8b36a;
+    --blue: #0c3443;
+    --white: #f5f0e5;
+}
+
+
+header {
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(227, 227, 227, 0.08);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 15px;
+    position: absolute;
+    top: 0;
+    left: 5%;
+    z-index: 10;
+}
+
+header h2 {
+    font-size: 27px;
+}
+
+span {
+    color: rgb(212, 212, 120);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color:rgb(237, 237, 137);
+}
+
+.header-btn,
+.btn {
+    text-decoration: none;
+    color: #081d28;
+    background-color: var(--gold);
+    padding: 14px 23px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.header-btn:hover,
+.main-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 750px;
+    background-image:url(https://images.openai.com/static-rsc-4/uSDMeMkEHXmo7vFuhXLy3VpzbZAG3r_F8grguXdaxHOuoOPzLCQYwpE_wk2Vi36Yk2fUoOq2Ks6OEe7w9JJs0wvH6BQkpitztbc7bExmk_QXzjN4QIwTQ_xt2jj3SBkrOcB1JWVQ-ZBvpUrSjVHBRDvv1R72Sr7gwEIP-KI7gJX4exjK_x28x38-BV327ofb?purpose=fullsize) ;
+  
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    padding: 150px 10% 80px;
+
+    position: relative;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.top-text,
+.small-title {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 75px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-desc {
+    font-size: 17px;
+    line-height: 30px;
+    color: #d4dce0;
+    max-width: 500px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn6 {
+    color: white;
+    text-decoration: none;
+    border: 1px solid var(--gold);
+    padding: 13px 22px;
+    border-radius: 5px;
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 10%;
+    right: 10%;
+
+    display: flex;
+    justify-content: space-between;
+
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+
+/* ABOUT */
+
+.about {
+    padding: 110px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+}
+
+.about-image {
+    width: 48%;
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 1px solid var(--gold);
+}
+
+.image-label {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    padding: 15px 25px;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.about-text {
+    width: 48%;
+}
+
+.about-text h2,
+.section-title h2 {
+    font-size: 43px;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.about-text p:not(.small-title) {
+    color: #bdcbd0;
+    line-height: 29px;
+    margin-bottom: 20px;
+}
+
+.about-text .main-btn {
+    display: inline-block;
+    margin-top: 15px;
+}
+
+/* MENU */
+
+.menu {
+    padding: 100px 10%;
+    background: #0c2937;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title p:not(.small-title) {
+    color: #aebdc4;
+}
+
+.menu-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.food-card {
+    width: 250px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.food-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+}
+
+.food-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 20px;
+}
+
+.food-info h3 {
+    margin-bottom: 12px;
+}
+
+.food-info p {
+    color: #b9c4c9;
+    line-height: 23px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.food-info h4 {
+    color: var(--gold);
+}
+
+/* CHEFS */
+
+.chefs {
+    padding: 100px 10%;
+}
+
+.chef-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.chef-card {
+    width: 280px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.15);
+    transition: 0.3s;
+}
+
+.chef-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+}
+
+.chef-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.chef-info {
+    padding: 20px;
+}
+
+.chef-info h3 {
+    margin-bottom: 10px;
+}
+
+.chef-info p {
+    color: var(--gold);
+}
+
+/* GALLERY */
+
+.gallery {
+    padding: 100px 10%;
+    background: #0c2937;
+}
+
+.gallery-images {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.gallery-images img {
+    width: calc(33.33% - 14px);
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+.gallery-images img:hover {
+    transform: scale(1.03);
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+footer h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+footer p {
+    color: #b9c4c9;
+    margin: 15px 0;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: var(--gold);
+}
+
+footer hr {
+    border: 0;
+    border-top: 1px solid #35505b;
+}
+
+footer {
+    background: #102a2a;
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+}
+
+footer h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+footer h2 span {
+    color: var(--gold);
+}
+
+footer p {
+    color: #b9c4c9;
+    margin: 15px 0;
+}
+
+.order-box {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 35px;
+    background: #193b38;
+    border: 1px solid var(--gold);
+    border-radius: 20px;
+    box-shadow: 0 10px 40px #0005;
+}
+
+.order-box h3 {
+    color: var(--gold);
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.order-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.order-box input,
+.order-box select,
+.order-box textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #49615b;
+    border-radius: 10px;
+    background: #102a2a;
+    color: white;
+    outline: none;
+    font-size: 15px;
+}
+
+.order-box textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.order-box button {
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    background: var(--gold);
+    color: #102a2a;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.order-box button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 30px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: var(--gold);
+}
+
+footer hr {
+    border: 0;
+    border-top: 1px solid #35505b;
+}
+
+@media(max-width: 500px) {
+    .order-box {
+        padding: 20px;
+    }
+
+    .footer-links {
+        gap: 18px;
+    }
+}
+
+
+/* MEDIA */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        position: relative;
+        left: auto;
+        margin: 10px auto;
+        width: 95%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 600px;
+        padding: 70px 7%;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero-bottom {
+        display: none;
+    }
+
+    .about {
+        flex-direction: column;
+        padding: 60px 7%;
+    }
+
+    .about-image,
+    .about-text {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .section-title h2 {
+        font-size: 32px;
+    }
+
+    .gallery-images img {
+        width: 100%;
+    }
+
+    .menu,
+    .chefs,
+    .gallery {
+        padding: 65px 7%;
+    }
+
+}
